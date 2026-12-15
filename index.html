@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sofía Bazán · Desarrolladora de Software</title>
+    <meta
+      name="description"
+      content="Portfolio de Sofía Bazán, desarrolladora de software de Mendoza, Argentina, enfocada en análisis de datos y testing / QA automation."
+    />
+    <meta name="theme-color" content="#0d1117" />
+    <meta name="author" content="Sofía Bazán" />
+
+    <!-- Iconos de la pestaña y de la pantalla de inicio en iPhone -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!--
+      Vista previa al compartir el link (LinkedIn, WhatsApp, Telegram, X...).
+      IMPORTANTE: cuando publiques el sitio, reemplazá https://TU-SITIO.netlify.app
+      por tu dirección real (en og:url, og:image y twitter:image): las redes
+      necesitan la dirección completa de la imagen para mostrarla.
+    -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://TU-SITIO.netlify.app/" />
+    <meta property="og:title" content="Sofía Bazán · Desarrolladora de Software" />
+    <meta
+      property="og:description"
+      content="Desarrolladora de Software · Datos y QA. Mendoza, Argentina · Disponible para trabajo remoto."
+    />
+    <meta property="og:image" content="https://TU-SITIO.netlify.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Soy Sofía Bazán · Desarrolladora de Software · Datos y QA" />
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sofía Bazán · Desarrolladora de Software" />
+    <meta
+      name="twitter:description"
+      content="Desarrolladora de Software · Datos y QA. Mendoza, Argentina · Disponible para trabajo remoto."
+    />
+    <meta name="twitter:image" content="https://TU-SITIO.netlify.app/og-image.png" />
+
+    <!--
+      Se ejecuta antes de que React cargue: aplica el tema y el idioma guardados
+      para evitar un "parpadeo" (por ejemplo, ver el modo oscuro un instante
+      cuando elegiste el claro).
+    -->
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem('theme') === 'light') {
+            document.documentElement.classList.remove('dark')
+          }
+          if (localStorage.getItem('lang') === 'en') {
+            document.documentElement.lang = 'en'
+          }
+        } catch (e) {}
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
