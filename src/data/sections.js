@@ -9,6 +9,6 @@ export const NAV_IDS = ['about', 'projects', 'contact']
 export const CV_PATH = '/Sofia-Bazan-CV.pdf'
 export const PHOTO_PATH = '/ilustraciones/contacto.jpg'
 export const ILLUSTRATIONS = {
-  hero: '/ilustraciones/hero.jpg',
-  contact: '/ilustraciones/contacto.jpg',
+  hero: '/ilustraciones/hero.svg',
+  contact: '/ilustraciones/contacto.svg',
 }

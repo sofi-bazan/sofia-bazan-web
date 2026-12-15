@@ -27,17 +27,13 @@ export default function Contact() {
         <Reveal delay={150} className="relative mx-auto flex flex-col items-center gap-6">
           <SpeechBubble className="-rotate-3">{t('contact.bubble')}</SpeechBubble>
           <Star className="absolute -top-4 -right-6 size-6 text-pink" />
-          {/* Imagen recortada en círculo, con una forma orgánica punteada detrás. */}
-          <div className="relative mt-2 size-52">
-            <div aria-hidden="true" className="blob absolute -inset-4 border-2 border-dashed border-pink/50 bg-pink/10" />
-            <div aria-hidden="true" className="dots absolute -bottom-6 -left-8 size-16" />
-            <span aria-hidden="true" className="absolute top-2 -right-5 size-3 rounded-full bg-pink" />
-            <IllustrationSlot
-              src={ILLUSTRATIONS.contact}
-              fit="cover"
-              alt={t('about.photoAlt')}
-              className="relative size-full rounded-full border-4 border-pink"
-            />
+          {/* Ilustración entera (sin recortar), con una forma orgánica punteada detrás.
+              alt vacío: es decorativa, los lectores de pantalla la saltean. */}
+          <div className="relative mt-2 w-full max-w-55 p-4 sm:max-w-65">
+            <div aria-hidden="true" className="blob absolute inset-0 border-2 border-dashed border-pink/50 bg-pink/10" />
+            <div aria-hidden="true" className="dots absolute -bottom-4 -left-6 size-16" />
+            <span aria-hidden="true" className="absolute top-2 -right-3 size-3 rounded-full bg-pink" />
+            <IllustrationSlot src={ILLUSTRATIONS.contact} className="relative h-auto max-h-60 w-full" />
           </div>
         </Reveal>
       </div>

@@ -94,19 +94,44 @@ html.theme-switching * {
 
 /* ---------- Fondos decorativos ---------- */
 
-/* Hero: fondo oscuro con brillos rosas suaves. */
+/*
+  Brillos rosas de fondo (hero y algunas secciones).
+  Van en una capa aparte (::before) con una máscara que los desvanece arriba y abajo:
+  así la sección empieza y termina exactamente en su color liso, y la ola que la
+  separa de la siguiente no deja ninguna franja ni corte.
+*/
 .hero-bg {
   background-color: var(--bg);
+}
+
+.hero-bg,
+.section-glow {
+  position: relative;
+  isolation: isolate; /* la capa de brillo queda detrás del contenido */
+}
+
+.hero-bg::before,
+.section-glow::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  mask-image: linear-gradient(to bottom, transparent, #000 20%, #000 75%, transparent);
+}
+
+/* Hero: brillos un poco más intensos. */
+.hero-bg::before {
   background-image:
-    radial-gradient(circle at 12% 20%, rgba(255, 105, 180, 0.18), transparent 40%),
-    radial-gradient(circle at 88% 75%, rgba(239, 147, 196, 0.14), transparent 40%);
+    radial-gradient(circle at 12% 25%, rgba(255, 105, 180, 0.18), transparent 40%),
+    radial-gradient(circle at 88% 65%, rgba(239, 147, 196, 0.14), transparent 40%);
 }
 
 /* Brillos más tenues para otras secciones (le dan algo "detrás" al efecto vidrio). */
-.section-glow {
+.section-glow::before {
   background-image:
-    radial-gradient(circle at 8% 15%, rgba(255, 105, 180, 0.09), transparent 35%),
-    radial-gradient(circle at 92% 85%, rgba(239, 147, 196, 0.08), transparent 35%);
+    radial-gradient(circle at 8% 25%, rgba(255, 105, 180, 0.09), transparent 35%),
+    radial-gradient(circle at 92% 70%, rgba(239, 147, 196, 0.08), transparent 35%);
 }
 
 /* Grilla de puntitos rosas. */

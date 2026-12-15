@@ -12,7 +12,7 @@ export default function ProfilePhoto() {
   const [failed, setFailed] = useState(false)
 
   return (
-    <div className="relative size-60 sm:size-72 md:size-80">
+    <div className="relative size-52 sm:size-64 md:size-72">
       {/* Decoración (aria-hidden: los lectores de pantalla la ignoran) */}
       <div aria-hidden="true" className="spin-slow absolute -inset-5 rounded-full border-2 border-dashed border-pink/60" />
       <div aria-hidden="true" className="absolute -inset-2 rounded-full border border-pink-soft/40" />

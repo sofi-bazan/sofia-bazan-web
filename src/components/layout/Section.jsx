@@ -16,11 +16,11 @@ export default function Section({ id, title, eyebrow, alt = false, className = '
     <section
       id={id}
       aria-labelledby={title ? titleId : undefined}
-      className={`relative scroll-mt-24 overflow-hidden py-16 md:py-24 ${alt ? 'bg-bg-alt' : 'bg-bg'} ${className}`}
+      className={`relative scroll-mt-24 overflow-hidden py-12 md:py-16 ${alt ? 'bg-bg-alt' : 'bg-bg'} ${className}`}
     >
       <div className="mx-auto max-w-6xl px-5">
         {title && (
-          <Reveal as="header" className="mb-12 text-center md:mb-16">
+          <Reveal as="header" className="mb-10 text-center md:mb-12">
             {eyebrow && <p className="mb-2 font-mono text-sm text-accent">{eyebrow}</p>}
             <h2 id={titleId} className="text-3xl font-bold md:text-4xl">
               <MarkerUnderline>{title}</MarkerUnderline>

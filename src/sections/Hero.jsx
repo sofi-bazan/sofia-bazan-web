@@ -22,7 +22,7 @@ export default function Hero() {
     <section
       id="home"
       aria-labelledby="home-title"
-      className="hero-bg relative overflow-hidden pt-32 pb-16 md:pt-40 md:pb-24"
+      className="hero-bg relative overflow-hidden pt-28 pb-10 md:pt-36 md:pb-14"
     >
       {/* Decoración de fondo */}
       <div aria-hidden="true" className="dots absolute top-28 right-[8%] size-32 opacity-40" />
@@ -64,13 +64,13 @@ export default function Hero() {
         <Reveal delay={400} className="flex flex-col items-center gap-6">
           {/* Ilustración con decoración alrededor: mancha rosa, puntos, estrella,
               garabato y una sombra abajo, como si estuviera "apoyada". */}
-          <div className="relative grid w-full max-w-xs place-items-center px-4 pt-4 pb-6">
+          <div className="relative grid w-full max-w-60 place-items-center px-4 pt-4 pb-6 sm:max-w-65 lg:max-w-75">
             <div aria-hidden="true" className="blob absolute inset-x-0 top-2 bottom-4 border-2 border-pink/40 bg-pink/15" />
             <div aria-hidden="true" className="dots absolute -top-2 -left-3 size-16" />
             <Star className="absolute top-0 right-3 size-6 text-pink" />
             <Squiggle className="absolute bottom-10 -left-6 w-16 -rotate-12 text-pink-soft" />
             <div aria-hidden="true" className="absolute bottom-3 h-4 w-3/5 rounded-[50%] bg-black/25 blur-sm" />
-            <IllustrationSlot src={ILLUSTRATIONS.hero} className="relative h-44 w-full lg:h-52" />
+            <IllustrationSlot src={ILLUSTRATIONS.hero} className="relative h-auto max-h-56 w-full" />
           </div>
           <ul aria-label={t('hero.statsLabel')} className="grid w-full grid-cols-3 gap-3 lg:flex lg:flex-col lg:gap-4">
             {stats.map((stat, index) => (
