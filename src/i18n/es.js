@@ -41,13 +41,12 @@ const es = {
     role: 'Desarrolladora de Software · Datos y QA',
     tagline:
       'Me enfoco en el análisis de datos y en el testing / QA automation. Busco mi primera experiencia como Data Analyst o QA Trainee / Junior.',
+    location: 'Mendoza, Argentina · Disponible para trabajo remoto',
     ctaProjects: 'Ver proyectos',
     statsLabel: 'Datos rápidos',
     stats: {
       projects: 'proyectos',
       english: 'Inglés',
-      remoteValue: 'Remoto',
-      remoteLabel: 'Disponible',
     },
   },
 
@@ -56,7 +55,7 @@ const es = {
     title: 'Sobre mí',
     photoAlt: 'Foto de Sofía Bazán',
     p1: 'Soy desarrolladora de software de Mendoza, Argentina. Estudié la Tecnicatura Universitaria en Desarrollo de Software en el ITU – UNCuyo: tengo todas las materias aprobadas y solo me falta la práctica profesional.',
-    p2: 'Me interesan el análisis de datos y el testing / QA automation. Ahora estoy aprendiendo SQL avanzado, Python para datos (pandas) y pytest.',
+    p2: 'Me interesan el análisis de datos y el testing / QA automation. Tengo muchas ganas de aprender: disfruto estudiar nuevas tecnologías y aplicarlas en mis proyectos.',
     info: {
       location: 'Ubicación',
       locationValue: 'Mendoza, Argentina',
@@ -90,11 +89,25 @@ const es = {
     solo: 'Individual',
     repo: 'Repositorio',
     demo: 'Demo',
+    site: 'Ver sitio',
     techLabel: 'Tecnologías',
-    aiNote: 'La suite de tests con Playwright se escribió con asistencia de IA.',
+    myRole: 'Mi rol',
     items: {
+      nacar: {
+        title: 'Nacar Atelier',
+        description:
+          'Tienda web con consulta por WhatsApp y panel de gestión para una marca de accesorios de Mendoza. Proyecto para una clienta real.',
+        aiNote: 'Desarrollado con asistencia de IA (Claude Code)',
+        role: [
+          'Relevamiento y documentación de requisitos',
+          'Revisión y pruebas de cada etapa',
+          'Reporte de defectos',
+          'Deploy',
+        ],
+      },
       farmastock: {
         title: 'FarmaStock',
+        aiNote: 'La suite de tests con Playwright se escribió con asistencia de IA.',
         description:
           'Proyecto integrador de la materia Metodología y Testing (ITU – UNCuyo). Desarrollamos un sistema web de gestión de stock para farmacias, con alertas de vencimiento y de stock mínimo, valor total del inventario e integración con la API pública de OpenFDA. Incluye una suite de tests automatizados con Playwright (UI, API, mocking y regresión).',
       },
@@ -106,7 +119,7 @@ const es = {
       secureInventory: {
         title: 'Secure Inventory Ecosystem',
         description:
-          'Proyecto integrador de la materia EGI: un sistema para inventariar las computadoras de los laboratorios de informática del ITU, con autenticación centralizada. Desarrollamos un backend en Flask desplegado en Kubernetes (Minikube) con Docker, en un entorno con MongoDB, SQL Server, Active Directory y pfSense.',
+          'Proyecto Integrador (EGI): un sistema para inventariar las computadoras de los laboratorios de informática del ITU, con autenticación centralizada. Desarrollamos un backend en Flask desplegado en Kubernetes (Minikube) con Docker, en un entorno con MongoDB, SQL Server, Active Directory y pfSense.',
       },
       taskManager: {
         title: 'Gestor de tareas en React',
