@@ -39,13 +39,12 @@ const en = {
     role: 'Software Developer · Data & QA',
     tagline:
       "I focus on data analysis and testing / QA automation. I'm looking for my first role as a Data Analyst or QA Trainee / Junior.",
+    location: 'Mendoza, Argentina · Available for remote work',
     ctaProjects: 'See projects',
     statsLabel: 'Quick facts',
     stats: {
       projects: 'projects',
       english: 'English',
-      remoteValue: 'Remote',
-      remoteLabel: 'Available',
     },
   },
 
@@ -88,11 +87,25 @@ const en = {
     solo: 'Solo',
     repo: 'Repository',
     demo: 'Demo',
+    site: 'Visit site',
     techLabel: 'Technologies',
-    aiNote: 'The Playwright test suite was written with AI assistance.',
+    myRole: 'My role',
     items: {
+      nacar: {
+        title: 'Nacar Atelier',
+        description:
+          'Online store with WhatsApp inquiries and an admin panel for an accessories brand from Mendoza. Built for a real client.',
+        aiNote: 'Built with AI assistance (Claude Code)',
+        role: [
+          'Requirements gathering and documentation',
+          'Review and testing of every stage',
+          'Defect reporting',
+          'Deployment',
+        ],
+      },
       farmastock: {
         title: 'FarmaStock',
+        aiNote: 'The Playwright test suite was written with AI assistance.',
         description:
           'Capstone project for the Metodología y Testing course (ITU – UNCuyo). We built a web-based stock management system for pharmacies, with expiry and minimum-stock alerts, total inventory value and integration with the public OpenFDA API. It includes an automated Playwright test suite (UI, API, mocking and regression).',
       },

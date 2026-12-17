@@ -11,7 +11,12 @@ export default function Projects() {
     <Section id="projects" title={t('projects.title')} eyebrow={t('projects.eyebrow')} alt>
       <div className="grid gap-6 md:grid-cols-2">
         {PROJECTS.map((project, index) => (
-          <Reveal key={project.id} delay={(index % 2) * 120}>
+          // Los proyectos con `wide` ocupan las dos columnas de la grilla.
+          <Reveal
+            key={project.id}
+            delay={project.wide ? 0 : (index % 2) * 120}
+            className={project.wide ? 'md:col-span-2' : ''}
+          >
             <ProjectCard project={project} />
           </Reveal>
         ))}

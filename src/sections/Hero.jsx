@@ -15,7 +15,6 @@ export default function Hero() {
   const stats = [
     { icon: FiFolder, value: PROJECTS.length, label: t('hero.stats.projects') },
     { icon: FiGlobe, value: 'B2', label: t('hero.stats.english') },
-    { icon: FiMapPin, value: t('hero.stats.remoteValue'), label: t('hero.stats.remoteLabel') },
   ]
 
   return (
@@ -49,6 +48,10 @@ export default function Hero() {
           <Reveal delay={200}>
             <p className="mt-5 font-mono text-lg sm:text-xl">{t('hero.role')}</p>
             <p className="mt-4 max-w-xl leading-relaxed text-muted">{t('hero.tagline')}</p>
+            <p className="mt-3 flex items-center gap-2 text-muted">
+              <FiMapPin aria-hidden="true" className="shrink-0 text-accent" />
+              {t('hero.location')}
+            </p>
           </Reveal>
 
           <Reveal delay={300} className="mt-8 flex flex-wrap gap-3">
@@ -72,13 +75,13 @@ export default function Hero() {
             <div aria-hidden="true" className="absolute bottom-3 h-4 w-3/5 rounded-[50%] bg-black/25 blur-sm" />
             <IllustrationSlot src={ILLUSTRATIONS.hero} className="relative h-auto max-h-56 w-full" />
           </div>
-          <ul aria-label={t('hero.statsLabel')} className="grid w-full grid-cols-3 gap-3 lg:flex lg:flex-col lg:gap-4">
+          <ul aria-label={t('hero.statsLabel')} className="grid w-full grid-cols-2 gap-3 lg:flex lg:flex-col lg:gap-4">
             {stats.map((stat, index) => (
               <StatCard
                 key={stat.label}
                 {...stat}
                 // En pantallas grandes, cada tarjeta queda un poco corrida: efecto "escalera".
-                className={['lg:mr-10', 'lg:ml-10', 'lg:mr-4'][index]}
+                className={['lg:mr-10', 'lg:ml-10'][index]}
               />
             ))}
           </ul>

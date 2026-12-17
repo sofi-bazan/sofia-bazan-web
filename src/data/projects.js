@@ -4,9 +4,21 @@
 // - team: true = grupal, false = individual.
 // - repo / demo: URLs. Si un link es LINK_..., el botón se muestra deshabilitado.
 //   Con `demo: null` el botón de Demo no aparece.
-// - aiNote: muestra la aclaración de que los tests se escribieron con asistencia de IA.
+// - aiNote: muestra la nota sobre el uso de IA (`projects.items.<id>.aiNote`).
+// - wide: la tarjeta ocupa las dos columnas de la grilla.
+// - demoLabel: texto del botón de demo ('demo' o 'site'), en `projects.<demoLabel>`.
 
 export const PROJECTS = [
+  {
+    id: 'nacar',
+    team: false,
+    wide: true,
+    aiNote: true,
+    tech: ['React', 'Node.js', 'Netlify Functions', 'MongoDB Atlas', 'Vitest', 'Playwright'],
+    repo: 'LINK_REPO_NACAR',
+    demo: 'https://nacaratelier.netlify.app/',
+    demoLabel: 'site',
+  },
   {
     id: 'farmastock',
     team: true,
