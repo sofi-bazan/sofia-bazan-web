@@ -66,17 +66,20 @@ export default function ProjectCard({ project }) {
             <span className="sr-only"> – {title}</span>
           </Button>
         )}
-        <Button
-          href={project.repo}
-          disabled={isPending(project.repo)}
-          disabledTitle={t('common.pendingLink')}
-          variant="outline"
-          size="sm"
-          icon={FiGithub}
-        >
-          {t('projects.repo')}
-          <span className="sr-only"> – {title}</span>
-        </Button>
+        {/* Con `repo: null` el botón de Repositorio no aparece. */}
+        {project.repo !== null && (
+          <Button
+            href={project.repo}
+            disabled={isPending(project.repo)}
+            disabledTitle={t('common.pendingLink')}
+            variant="outline"
+            size="sm"
+            icon={FiGithub}
+          >
+            {t('projects.repo')}
+            <span className="sr-only"> – {title}</span>
+          </Button>
+        )}
       </div>
     </GlassCard>
   )
